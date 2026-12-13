@@ -1,0 +1,13 @@
+# ملفات مش لازم تترفع
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.onnx
+*.safetensors
+*.ckpt
+venv/
+__pycache__/
+.env
+*.token
+.DS_Store
